@@ -5,6 +5,7 @@
 1. Plug glass into your computer
 1. Install the following APKs: [GlassLauncher.apk](http://web.engr.oregonstate.edu/~lazewatd/apk/GlassLauncher.apk), [BarcodeScanner-debug.apk](http://web.engr.oregonstate.edu/~lazewatd/apk/BarcodeScanner-debug.apk), [ROSGlass.apk](http://web.engr.oregonstate.edu/~lazewatd/apk/ROSGlass.apk) (`adb install [path to apk]`)
 1. Create a text QR code with your computer's IP address in the form `[ip address]:[port]`  (http://zxing.appspot.com/generator/)
+
 ## Running
 
 1. On your computer, `roslaunch projector_interface/study/glass.launch ip:=[ip address] port:=[port]` (this is included in study_prereqs.launch, so if that is already running, don't run glass.launch).
