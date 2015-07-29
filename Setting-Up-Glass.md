@@ -4,7 +4,7 @@
 1. Make sure debug mode is enabled on glass:  Settings -> Device Info -> Turn on Debug
 1. Plug glass into your computer
 1. Install the following APKs: [GlassLauncher.apk](http://web.engr.oregonstate.edu/~lazewatd/apk/GlassLauncher.apk), [BarcodeScanner-debug.apk](http://web.engr.oregonstate.edu/~lazewatd/apk/BarcodeScanner-debug.apk), [ROSGlass.apk](http://web.engr.oregonstate.edu/~lazewatd/apk/ROSGlass.apk) (`adb install [path to apk]`)
-If you see `Failure [INSTALL_FAILED_ALREADY_EXISTS]`, use `adb install -r`
+  If you see `Failure [INSTALL_FAILED_ALREADY_EXISTS]`, use `adb install -r`
 1. Create a text QR code with your computer's IP address in the form `[ip address]:[port]`  (http://zxing.appspot.com/generator/)
 
 ## Running
